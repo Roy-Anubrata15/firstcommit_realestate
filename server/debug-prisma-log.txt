@@ -1,0 +1,29 @@
+prisma:cli:bin Failed to initialize the command state: Error: ENOENT: no such file or directory, open 'C:\Users\USER\AppData\Roaming\prisma-nodejs\Config\commands.json' +563ms
+prisma:config:loadConfigFromFile Config file loaded in 45.72ms +505ms
+prisma:config:loadConfigFromFile No config file found in the current working directory E:\final_realestate\server +0ms
+prisma:getSchema prismaConfig null +55ms
+prisma:getSchema Checking existence of E:\final_realestate\server\schema.prisma +0ms
+prisma:getSchema Reading schema from single file E:\final_realestate\server\schema.prisma +0ms
+prisma:getSchema Checking existence of E:\final_realestate\server\prisma\schema.prisma +1ms
+prisma:getSchema Reading schema from single file E:\final_realestate\server\prisma\schema.prisma +0ms
+prisma:getConfig Using getConfig Wasm +1ms
+prisma:getConfig config data retrieved without errors in getConfig Wasm +11ms
+prisma:engines binaries to download schema-engine, libquery-engine +629ms
+prisma:getSchema Reading schema from single file E:\final_realestate\server\prisma\schema.prisma +2ms
+prisma:getSchema Reading schema from single file E:\final_realestate\server\prisma\schema.prisma +0ms
+prisma:getConfig Using getConfig Wasm +14ms
+prisma:getConfig config data retrieved without errors in getConfig Wasm +1ms
+prisma:cli:checkpoint runCheckpointClientCheck(): Execution time for getting info: 17.746700000000033 ms +1ms
+prisma:loadEnv project root found at E:\final_realestate\server\package.json +14ms
+prisma:getSchema prismaConfig null +1ms
+prisma:tryLoadEnv Environment variables loaded from E:\final_realestate\server\.env +0ms
+Environment variables loaded from .env
+prisma:getSchema Reading schema from single file E:\final_realestate\server\prisma\schema.prisma +1ms
+Prisma schema loaded from prisma\schema.prisma
+prisma:getConfig Using getConfig Wasm +1ms
+prisma:getConfig config data retrieved without errors in getConfig Wasm +2ms
+Datasource "db": PostgreSQL database "realestate1", schema "public" at "localhost:5432"
+
+Error: Schema engine error:
+ERROR: zero-length delimited identifier at or near """"
+

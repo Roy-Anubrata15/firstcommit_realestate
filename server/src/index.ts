@@ -7,13 +7,15 @@ import cors from "cors";
 import helmet from "helmet";
 import morgan from "morgan";
 import authMiddleware from "./middleware/authMiddleware";
+ import propertyRoutes from "./routes/propertyroutes";
 
 console.log("Starting server... 1");
 
 /* ROUTES */
 import tenantRoutes from "./routes/tenantRoutes";
 import managerRoutes from "./routes/managerRoutes";
-
+import leasRoutes from "./routes/leaseRoutes";
+import applicationRoutes from "./routes/applicationRoutes";
 console.log("Starting server... 2");
 
 /* CONFIG */
@@ -40,6 +42,9 @@ app.get("/", (req, res) => {
 
 console.log("Routes registered");
 
+app.use("/applications",  applicationRoutes);
+app.use("/properties", propertyRoutes);
+app.use("/leases", leasRoutes);
 app.use("/tenants", authMiddleware(["tenant"]), tenantRoutes);
 app.use("/managers", authMiddleware(["manager"]), managerRoutes);
 

@@ -4,7 +4,7 @@ import {
   createManager,
   updateManager,
   getManagerProperties,
-} from "../controllers/managerControllers.js";
+} from "../controllers/managerControllers";
 
 const router = express.Router();
 

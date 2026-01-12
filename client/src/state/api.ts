@@ -690,7 +690,6 @@ export const api = createApi({
 
         return `applications?${queryParams.toString()}`;
       },
-      providesTags: ["Applications"],
       async onQueryStarted(_, { queryFulfilled }) {
         await withToast(queryFulfilled, {
           error: "Failed to fetch applications.",

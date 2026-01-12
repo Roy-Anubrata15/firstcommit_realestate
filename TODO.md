@@ -1,7 +1,5 @@
-# TODO: Enable Map Display on Search Properties Page
-
-## Tasks
-- [x] Uncomment the Map component in client/src/app/(nondashboard)/search/page.tsx
-- [x] Uncomment the property markers code in client/src/app/(nondashboard)/search/Map.tsx
-- [ ] Verify NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN is set in client/.env
-- [ ] Test the map display and check for console errors
+- [x] Analyze the issue: Applications submitted by tenants not showing in manager's applications page
+- [x] Investigate code: Found that getApplications query has providesTags ["Applications"], which caches the data
+- [x] Fix: Remove providesTags from getApplications to prevent caching stale data
+- [x] Add logging to listApplications for debugging
+- [x] Test: User confirmed the issue is resolved - applications now show up in manager's page immediately after submission

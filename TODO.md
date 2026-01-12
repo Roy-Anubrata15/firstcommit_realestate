@@ -3,3 +3,4 @@
 - [x] Fix: Remove providesTags from getApplications to prevent caching stale data
 - [x] Add logging to listApplications for debugging
 - [x] Test: User confirmed the issue is resolved - applications now show up in manager's page immediately after submission
+- [x] Fix toast messages: Added missing Toaster component to layout.tsx for sonner toast library
